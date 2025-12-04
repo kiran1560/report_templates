@@ -37,14 +37,17 @@
     --radius: 0.75rem;
 
     /* Custom Medical Theme Colors */
-    --medical-pink: 340 65% 55%;
-    --medical-pink-light: 340 45% 92%;
-    --medical-pink-dark: 340 65% 40%;
-    --medical-rose: 350 60% 65%;
-    --medical-blush: 340 30% 97%;
-    --table-header: 340 50% 48%;
-    --table-border: 340 30% 80%;
-    --table-row-alt: 340 20% 98%;
+  
+--medical-pink: 345 55% 70%;
+--medical-pink-light: 345 45% 90%;
+--medical-pink-dark: 345 65% 55%;
+--medical-rose: 350 50% 75%;
+--medical-blush: 345 30% 95%;
+--table-header: 345 50% 60%;
+--table-border: 345 25% 85%;
+--table-row-alt: 345 20% 97%;
+
+
 
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;

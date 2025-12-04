@@ -18,10 +18,10 @@ export default function CreateReport() {
   const template = getTemplateByType(type || '');
 
   const [labInfo, setLabInfo] = useState<LabInfo>({
-    name: 'City Diagnostic Laboratory',
-    phone: '+91 98765 43210',
-    address: '123 Healthcare Avenue, Medical District, City - 400001',
-    email: 'contact@citydiagnostics.com',
+    name: ' Diagnostic Laboratory',
+    phone: '+91 N/A',
+    address: 'N/A',
+    email: 'contact@gmail.com',
   });
 
   const [patientInfo, setPatientInfo] = useState<PatientInfo>({
@@ -111,7 +111,7 @@ export default function CreateReport() {
       {/* Report Preview */}
       <div className="max-w-[1400px] mx-auto px-4 py-6">
         <h2 className="text-lg font-semibold text-foreground mb-4 no-print">
-          {template.icon} Creating: {template.title}
+           Creating: {template.title}
         </h2>
 
         <div id="report-preview" className="report-container animate-scale-in">

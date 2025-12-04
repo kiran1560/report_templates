@@ -34,9 +34,9 @@ const Index = () => {
         <div className="max-w-6xl mx-auto">
           <div className="flex items-center gap-3 mb-2">
             <FileText className="w-8 h-8" />
-            <h1 className="text-3xl font-bold">Lab Report Generator</h1>
+            <h1 className="text-3xl font-bold">Lab Report Templates</h1>
           </div>
-          <p className="text-primary-foreground/80">Create professional medical test reports with ease</p>
+
         </div>
       </header>
 
@@ -107,9 +107,7 @@ const Index = () => {
               <div className="text-center py-16">
                 <FileText className="w-16 h-16 mx-auto text-muted-foreground/50 mb-4" />
                 <p className="text-muted-foreground">No reports saved yet.</p>
-                <p className="text-sm text-muted-foreground mt-1">
-                  Create a report from the templates above.
-                </p>
+               
               </div>
             ) : (
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -127,13 +125,6 @@ const Index = () => {
           </div>
         )}
       </main>
-
-      {/* Footer */}
-      <footer className="bg-card border-t border-border py-6 mt-auto">
-        <div className="max-w-6xl mx-auto px-6 text-center text-sm text-muted-foreground">
-          <p>Lab Report Generator - Professional Medical Report Templates</p>
-        </div>
-      </footer>
     </div>
   );
 };

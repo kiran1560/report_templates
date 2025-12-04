@@ -26,7 +26,7 @@ export function ReportFooter({
             value={remarks}
             onChange={(e) => onRemarksChange?.(e.target.value)}
             className="w-full border border-border rounded-lg p-3 min-h-[80px] focus:outline-none focus:ring-2 focus:ring-primary/50 resize-none"
-            placeholder="Enter remarks or comments..."
+            placeholder="Enter remarks ..."
           />
         ) : (
           <div className="border border-border rounded-lg p-3 min-h-[60px] text-sm">
@@ -78,7 +78,6 @@ export function ReportFooter({
 
         <div className="mt-6 pt-4 border-t border-border text-center text-xs text-muted-foreground">
           <p>This is a computer generated report. Please consult your physician for interpretation.</p>
-          <p className="mt-1">*** End of Report ***</p>
         </div>
       </div>
     </div>

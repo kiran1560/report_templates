@@ -31,7 +31,7 @@ export function ReportHeader({
   };
 
   return (
-    <div className="report-header">
+    <div className="report-header text-black">
       <div className="flex justify-between items-start">
         <div className="flex-1">
           {editable ? (
@@ -39,7 +39,8 @@ export function ReportHeader({
               type="text"
               value={labInfo.name}
               onChange={(e) => handleLabChange('name', e.target.value)}
-              className="text-2xl font-bold bg-transparent border-b border-white/30 w-full focus:outline-none focus:border-white mb-2"
+              className="text-2xl font-bold text-white bg-transparent  border-black/30 w-full focus:outline-none focus:border-black mb-2"
+
               placeholder="Lab Name"
             />
           ) : (
@@ -53,7 +54,8 @@ export function ReportHeader({
                   type="text"
                   value={labInfo.address}
                   onChange={(e) => handleLabChange('address', e.target.value)}
-                  className="bg-transparent border-b border-white/30 w-full focus:outline-none focus:border-white"
+                  className="bg-transparent border-black/30 w-full text-white focus:outline-none focus:border-black"
+
                   placeholder="Address"
                 />
                 <div className="flex gap-4 mt-1">
@@ -61,14 +63,16 @@ export function ReportHeader({
                     type="text"
                     value={labInfo.phone}
                     onChange={(e) => handleLabChange('phone', e.target.value)}
-                    className="bg-transparent border-b border-white/30 focus:outline-none focus:border-white"
+                   className="bg-transparent border-black/30 w-full text-white focus:outline-none focus:border-black"
+
                     placeholder="Phone"
                   />
                   <input
                     type="email"
                     value={labInfo.email}
                     onChange={(e) => handleLabChange('email', e.target.value)}
-                    className="bg-transparent border-b border-white/30 focus:outline-none focus:border-white"
+                   className="bg-transparent border-black/30 w-full text-white focus:outline-none focus:border-black"
+
                     placeholder="Email"
                   />
                 </div>
@@ -95,8 +99,9 @@ export function ReportHeader({
         </div>
       </div>
 
-      <div className="mt-4 bg-white/10 rounded-lg p-4">
-        <h2 className="text-lg font-semibold mb-3 text-center border-b border-white/20 pb-2">
+     <div className="mt-4 bg-white rounded-lg p-4">
+
+        <h2 className="text-lg font-semibold mb-3 text-center border-b border-black/20 pb-2">
           {reportTitle}
         </h2>
         
@@ -108,7 +113,7 @@ export function ReportHeader({
                 type="text"
                 value={patientInfo.name}
                 onChange={(e) => handlePatientChange('name', e.target.value)}
-                className="bg-transparent border-b border-white/30 flex-1 focus:outline-none focus:border-white"
+                className="bg-transparent border-b border-black/30 flex-1 focus:outline-none focus:border-black"
                 placeholder="Enter patient name"
               />
             ) : (
@@ -123,7 +128,7 @@ export function ReportHeader({
                 type="text"
                 value={patientInfo.sampleId}
                 onChange={(e) => handlePatientChange('sampleId', e.target.value)}
-                className="bg-transparent border-b border-white/30 flex-1 focus:outline-none focus:border-white"
+                className="bg-transparent border-b border-black/30 flex-1 focus:outline-none focus:border-black"
                 placeholder="Enter sample ID"
               />
             ) : (
@@ -139,19 +144,19 @@ export function ReportHeader({
                   type="text"
                   value={patientInfo.age}
                   onChange={(e) => handlePatientChange('age', e.target.value)}
-                  className="bg-transparent border-b border-white/30 w-16 focus:outline-none focus:border-white"
+                  className="bg-transparent border-b border-black/30 w-16 focus:outline-none focus:border-black"
                   placeholder="Age"
                 />
                 <span>/</span>
                 <select
                   value={patientInfo.gender}
                   onChange={(e) => handlePatientChange('gender', e.target.value)}
-                  className="bg-transparent border-b border-white/30 focus:outline-none focus:border-white"
+                  className="bg-transparent border-b border-black/30 focus:outline-none focus:border-black"
                 >
-                  <option value="" className="text-foreground">Select</option>
-                  <option value="Male" className="text-foreground">Male</option>
-                  <option value="Female" className="text-foreground">Female</option>
-                  <option value="Other" className="text-foreground">Other</option>
+                  <option value="" className="text-black">Select</option>
+                  <option value="Male" className="text-black">Male</option>
+                  <option value="Female" className="text-black">Female</option>
+                  <option value="Other" className="text-black">Other</option>
                 </select>
               </div>
             ) : (
@@ -166,7 +171,7 @@ export function ReportHeader({
                 type="datetime-local"
                 value={patientInfo.collectedAt}
                 onChange={(e) => handlePatientChange('collectedAt', e.target.value)}
-                className="bg-transparent border-b border-white/30 flex-1 focus:outline-none focus:border-white"
+                className="bg-transparent border-b border-black/30 flex-1 focus:outline-none focus:border-black"
               />
             ) : (
               <span>{new Date(patientInfo.collectedAt).toLocaleString()}</span>
@@ -180,7 +185,7 @@ export function ReportHeader({
                 type="text"
                 value={patientInfo.referredBy}
                 onChange={(e) => handlePatientChange('referredBy', e.target.value)}
-                className="bg-transparent border-b border-white/30 flex-1 focus:outline-none focus:border-white"
+                className="bg-transparent border-b border-black/30 flex-1 focus:outline-none focus:border-black"
                 placeholder="Doctor name"
               />
             ) : (
@@ -195,7 +200,7 @@ export function ReportHeader({
                 type="datetime-local"
                 value={patientInfo.reportedAt}
                 onChange={(e) => handlePatientChange('reportedAt', e.target.value)}
-                className="bg-transparent border-b border-white/30 flex-1 focus:outline-none focus:border-white"
+                className="bg-transparent border-b border-black/30 flex-1 focus:outline-none focus:border-black"
               />
             ) : (
               <span>{new Date(patientInfo.reportedAt).toLocaleString()}</span>

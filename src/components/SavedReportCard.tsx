@@ -19,20 +19,20 @@ export function SavedReportCard({ report, onView, onDelete, onDownload }: SavedR
     kidney: 'Kidney Function',
   };
 
-  const typeIcons: Record<string, string> = {
-    blood: '🩸',
-    urine: '🧪',
-    thyroid: '🦋',
-    lipid: '❤️',
-    liver: '🫀',
-    kidney: '🫘',
-  };
+  // const typeIcons: Record<string, string> = {
+  //   blood: '🩸',
+  //   urine: '🧪',
+  //   thyroid: '🦋',
+  //   lipid: '❤️',
+  //   liver: '🫀',
+  //   kidney: '🫘',
+  // };
 
   return (
     <div className="bg-card border border-border rounded-xl p-4 hover:shadow-lg transition-shadow">
       <div className="flex items-start justify-between">
         <div className="flex items-center gap-3">
-          <span className="text-3xl">{typeIcons[report.type]}</span>
+          {/* <span className="text-3xl">{typeIcons[report.type]}</span> */}
           <div>
             <h3 className="font-semibold text-foreground">{report.patientInfo.name}</h3>
             <p className="text-sm text-muted-foreground">{typeLabels[report.type]}</p>

@@ -76,7 +76,7 @@ export default function ViewReport() {
       {/* Report View */}
       <div className="max-w-[1400px] mx-auto px-4 py-6">
         <h2 className="text-lg font-semibold text-foreground mb-4 no-print">
-          {template?.icon} {template?.title} Report
+           {template?.title} Report
         </h2>
 
         <div id="report-view" className="report-container animate-scale-in">
