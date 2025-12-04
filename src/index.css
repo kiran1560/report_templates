@@ -1,88 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Merriweather:wght@400;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
-
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --background: 340 30% 98%;
+    --foreground: 340 30% 15%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 340 30% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 340 30% 15%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    --primary: 340 65% 55%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 340 25% 95%;
+    --secondary-foreground: 340 30% 25%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 340 20% 94%;
+    --muted-foreground: 340 15% 45%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --accent: 340 45% 90%;
+    --accent-foreground: 340 65% 35%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    --border: 340 25% 88%;
+    --input: 340 25% 88%;
+    --ring: 340 65% 55%;
 
-    --radius: 0.5rem;
+    --radius: 0.75rem;
+
+    /* Custom Medical Theme Colors */
+    --medical-pink: 340 65% 55%;
+    --medical-pink-light: 340 45% 92%;
+    --medical-pink-dark: 340 65% 40%;
+    --medical-rose: 350 60% 65%;
+    --medical-blush: 340 30% 97%;
+    --table-header: 340 50% 48%;
+    --table-border: 340 30% 80%;
+    --table-row-alt: 340 20% 98%;
 
     --sidebar-background: 0 0% 98%;
-
     --sidebar-foreground: 240 5.3% 26.1%;
-
     --sidebar-primary: 240 5.9% 10%;
-
     --sidebar-primary-foreground: 0 0% 98%;
-
     --sidebar-accent: 240 4.8% 95.9%;
-
     --sidebar-accent-foreground: 240 5.9% 10%;
-
     --sidebar-border: 220 13% 91%;
-
     --sidebar-ring: 217.2 91.2% 59.8%;
   }
 
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
+    --background: 340 20% 8%;
+    --foreground: 340 10% 95%;
 
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
+    --card: 340 20% 12%;
+    --card-foreground: 340 10% 95%;
 
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 340 20% 12%;
+    --popover-foreground: 340 10% 95%;
 
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
+    --primary: 340 55% 60%;
+    --primary-foreground: 340 30% 10%;
 
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 340 20% 18%;
+    --secondary-foreground: 340 10% 90%;
 
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    --muted: 340 20% 18%;
+    --muted-foreground: 340 15% 60%;
 
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
+    --accent: 340 30% 25%;
+    --accent-foreground: 340 45% 85%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 40% 98%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
+    --border: 340 20% 20%;
+    --input: 340 20% 20%;
+    --ring: 340 55% 60%;
+
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -100,6 +102,109 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-poppins;
+  }
+}
+
+@layer components {
+  .report-container {
+    @apply bg-white w-[210mm] min-h-[297mm] mx-auto shadow-2xl;
+  }
+
+  .report-header {
+    @apply bg-gradient-to-r from-medical-pink to-medical-rose text-white p-6;
+  }
+
+  .report-table {
+    @apply w-full border-collapse;
+  }
+
+  .report-table th {
+    @apply bg-table-header text-white py-3 px-4 text-left font-semibold text-sm;
+  }
+
+  .report-table td {
+    @apply border border-table-border py-2.5 px-4 text-sm;
+  }
+
+  .report-table tr:nth-child(even) td {
+    @apply bg-table-row-alt;
+  }
+
+  .template-card {
+    @apply bg-card rounded-2xl shadow-lg border border-border overflow-hidden transition-all duration-300 hover:shadow-xl hover:scale-[1.02] hover:border-primary/50 cursor-pointer;
+  }
+
+  .template-card-header {
+    @apply bg-gradient-to-br from-medical-pink to-medical-rose h-32 flex items-center justify-center;
+  }
+
+  .signature-line {
+    @apply border-t-2 border-foreground/30 pt-2 text-center text-sm;
+  }
+
+  .input-field {
+    @apply border-b border-dashed border-muted-foreground/40 bg-transparent focus:outline-none focus:border-primary min-w-[100px] px-1;
+  }
+}
+
+@layer utilities {
+  .font-poppins {
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .font-merriweather {
+    font-family: 'Merriweather', serif;
+  }
+
+  .bg-medical-pink {
+    background-color: hsl(var(--medical-pink));
+  }
+
+  .bg-medical-pink-light {
+    background-color: hsl(var(--medical-pink-light));
+  }
+
+  .bg-medical-blush {
+    background-color: hsl(var(--medical-blush));
+  }
+
+  .text-medical-pink {
+    color: hsl(var(--medical-pink));
+  }
+
+  .text-medical-pink-dark {
+    color: hsl(var(--medical-pink-dark));
+  }
+
+  .bg-table-header {
+    background-color: hsl(var(--table-header));
+  }
+
+  .border-table-border {
+    border-color: hsl(var(--table-border));
+  }
+
+  .bg-table-row-alt {
+    background-color: hsl(var(--table-row-alt));
+  }
+
+  .from-medical-pink {
+    --tw-gradient-from: hsl(var(--medical-pink));
+  }
+
+  .to-medical-rose {
+    --tw-gradient-to: hsl(var(--medical-rose));
+  }
+
+  @media print {
+    .no-print {
+      display: none !important;
+    }
+    
+    .report-container {
+      box-shadow: none;
+      margin: 0;
+    }
   }
 }
